@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/plugins/station_attribute_filler" >
+        <file>icon.png</file>
+    </qresource>
+</RCC>
